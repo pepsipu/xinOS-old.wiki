@@ -9,4 +9,5 @@ Each game in the list has 3 parameters. The name of the game, the author of the 
 {.name = "xinSnake", .author = "pepsipu", .init = xs_main}
 ```
 
-The first two are self explanatory, but let's talk about the main function. The main function is the memory address to actual code.
+The first two are self explanatory, but let's talk about the main function. The `init` attribute is the memory address to actual main function code.
+
