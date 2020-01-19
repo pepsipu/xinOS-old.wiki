@@ -9,5 +9,7 @@ Each game in the list has 3 parameters. The name of the game, the author of the 
 {.name = "xinSnake", .author = "pepsipu", .init = xs_main}
 ```
 
-The first two are self explanatory, but let's talk about the main function. The `init` attribute is the memory address to actual main function code.
+The first two are self-explanatory, but let's talk about the main function. The `init` attribute is the memory address to actual main function code. xinOS will call this function when your game is launched. This main function should take in no parameters and return an integer as a status code.
+
+That's it! No special build options or anything, just add an entry and you're done.
 
